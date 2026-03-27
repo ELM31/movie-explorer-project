@@ -45,9 +45,9 @@ function App() {
   };
 
   useEffect(() => {
-    fetchMovies()
-  }, [currentPage, currentSort, searchQuery])
-
+    fetchMovies();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentPage, currentSort, searchQuery]);
 
 
   return (
